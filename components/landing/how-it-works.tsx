@@ -8,16 +8,16 @@ const steps = [
     },
     {
         number: "02",
-        title: "AI Understands Context",
+        title: "AI Refines Your Message",
         description:
-            "Gemini AI analyzes your intent, emotion and communication style before rewriting.",
+            "ThoughtFilter-1.0 uses a QLoRA fine-tuned Qwen3-4B model to rewrite your message in the selected tone while aiming to preserve its original meaning.",
         emoji: "🧠",
     },
     {
         number: "03",
-        title: "Receive Professional Rewrite",
+        title: "Receive Your Refined Message",
         description:
-            "Get a respectful, confident and professional version while preserving your original message.",
+            "Review a clearer version in your selected tone. Check the rewritten message before sending it.",
         emoji: "✨",
     },
     {
