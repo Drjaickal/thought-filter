@@ -3,7 +3,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38BDF8)
 ![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748)
-![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4)
+![ThoughtFilter](https://img.shields.io/badge/AI-ThoughtFilter--1.0-blueviolet)
+![Model](https://img.shields.io/badge/Model-Qwen3--4B-green)
+![Fine-tuning](https://img.shields.io/badge/Fine--tuning-QLoRA-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <div align="center">
@@ -16,7 +18,7 @@ An AI-powered SaaS that rewrites emotional, impulsive, or unclear messages into 
 
 ### 🌐 Live Demo
 
-**[https://YOUR_VERCEL_URL.vercel.app](https://thought-filter.vercel.app/)**
+**[Live Demo](https://thought-filter.vercel.app/)**
 
 </div>
 
