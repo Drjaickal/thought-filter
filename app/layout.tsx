@@ -30,11 +30,13 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Rewrite emotional thoughts into clear, confident, and professional communication using Google's Gemini AI.",
+    "Rewrite emotional thoughts into clear, confident, and professional communication using ThoughtFilter-1.0, powered by a QLoRA fine-tuned Qwen3-4B model.",
 
   keywords: [
     "AI",
-    "Gemini AI",
+    "Qwen3-4B",
+    "QLoRA",
+    "ThoughtFilter-1.0",
     "Thought Filter",
     "AI communication",
     "message rewriter",
