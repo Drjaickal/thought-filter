@@ -1,3 +1,4 @@
+
 import { RewriteTone } from "@prisma/client";
 
 export interface RewriteRequest {
@@ -7,10 +8,12 @@ export interface RewriteRequest {
 
 export interface RewriteResult {
     rewrittenText: string;
-    intent: string;
-    emotion: string;
-    audience: string;
-    toxicity: number;
+
+    // Optional analysis fields
+    intent: string | null;
+    emotion: string | null;
+    audience: string | null;
+    toxicity: number | null;
 
     model: string;
     promptVersion: string;
