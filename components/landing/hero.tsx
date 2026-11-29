@@ -28,8 +28,8 @@ export default function Hero() {
 
                 <p className="mt-8 max-w-3xl text-xl leading-9 text-muted">
                     Thought Filter transforms emotional thoughts into
-                    confident, respectful and professional communication
-                    using Google&apos;s Gemini AI.
+                    clear, confident and professional communication using
+                    ThoughtFilter-1.0, our QLoRA fine-tuned Qwen3-4B model.
                 </p>
 
                 <div className="mt-12 flex flex-wrap gap-5">
@@ -53,11 +53,11 @@ export default function Hero() {
                 <div className="glass shadow-glow mt-24 rounded-3xl border border-border p-8 backdrop-blur">
                     <div className="mb-4 flex items-center justify-between">
                         <span className="text-sm uppercase tracking-widest text-primary">
-                            Live Preview
+                            Example Preview
                         </span>
 
                         <span className="rounded-full bg-primary/15 px-3 py-1 text-xs text-primary">
-                            AI ONLINE
+                            ILLUSTRATIVE EXAMPLE
                         </span>
                     </div>
 
