@@ -1,49 +1,41 @@
-import { RewriteRequest, RewriteResult } from "./types/ai.types";
-import { REWRITE_PROMPT } from "./prompts/rewrite.prompt";
-import { gemini } from "./providers/gemini";
-import { parseGeminiResponse } from "./parser";
 
-const MODEL = "gemini-3.5-flash-lite";
-const PROMPT_VERSION = "v1";
+import { RewriteTone } from "@prisma/client";
+import { RewriteRequest, RewriteResult } from "./types/ai.types";
+import {
+    rewriteWithThoughtFilter,
+    ThoughtFilterTone,
+} from "./providers/thoughtfilter";
+
+const PROMPT_VERSION = "thoughtfilter-exp02-v1";
+
+const TONE_MAP: Record<RewriteTone, ThoughtFilterTone> = {
+    [RewriteTone.PROFESSIONAL]: "Professional",
+    [RewriteTone.CORPORATE]: "Corporate",
+    [RewriteTone.FRIENDLY]: "Friendly",
+    [RewriteTone.EXECUTIVE]: "Confident",
+};
 
 export async function rewriteText(
     request: RewriteRequest
 ): Promise<RewriteResult> {
-    const prompt = `
-${REWRITE_PROMPT}
-
-Tone:
-${request.tone}
-
-Message:
-${request.text.trim()}
-`;
-
     try {
-        const response = await gemini.models.generateContent({
-            model: MODEL,
-            contents: prompt,
+        const response = await rewriteWithThoughtFilter({
+            message: request.text.trim(),
+            tone: TONE_MAP[request.tone],
+            context: "General communication",
         });
 
-        const text = response.text?.trim();
-
-        if (!text) {
-            throw new Error("Gemini returned an empty response.");
-        }
-
-        const parsed = parseGeminiResponse(text);
-
         return {
-            rewrittenText: parsed.rewrittenText,
-            intent: parsed.intent,
-            emotion: parsed.emotion,
-            audience: parsed.audience,
-            toxicity: parsed.toxicity,
-            model: MODEL,
+            rewrittenText: response.rewritten_message,
+            intent: null,
+            emotion: null,
+            audience: null,
+            toxicity: null,
+            model: response.model,
             promptVersion: PROMPT_VERSION,
         };
     } catch (error) {
-        console.error("Gemini rewrite failed:", error);
+        console.error("ThoughtFilter rewrite failed:", error);
 
         throw new Error(
             "Unable to rewrite your thought at the moment. Please try again."
