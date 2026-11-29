@@ -11,8 +11,8 @@ export default function Footer() {
                     </h3>
 
                     <p className="text-muted mt-3 max-w-md text-sm leading-7">
-                        AI-powered communication intelligence platform that helps
-                        professionals express themselves clearly and confidently.
+                        AI-powered communication assistant that helps
+                        professionals rewrite messages with greater clarity and confidence.
                     </p>
                 </div>
 
@@ -34,12 +34,12 @@ export default function Footer() {
                     </a>
 
                     <a
-                        href="https://ai.google.dev/"
+                        href="https://github.com/Drjaickal/thoughtfilter-1.0"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-muted hover:text-primary transition-colors"
                     >
-                        Gemini AI
+                        Model & Training
                     </a>
                 </div>
             </div>
@@ -47,11 +47,11 @@ export default function Footer() {
             <div className="border-t border-border">
                 <div className="text-muted mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-sm md:flex-row">
                     <p>
-                        © {new Date().getFullYear()} Thought Filter. All rights reserved.
+                        &copy; {new Date().getFullYear()} Thought Filter. All rights reserved.
                     </p>
 
                     <p>
-                        Built with ❤️ using Next.js, Prisma, Clerk & Gemini AI.
+                        Built with ❤️ using Next.js, Prisma, Clerk & ThoughtFilter-1.0.
                     </p>
                 </div>
             </div>
