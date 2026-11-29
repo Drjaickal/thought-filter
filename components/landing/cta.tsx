@@ -21,7 +21,8 @@ export default function CTA() {
 
                     <p className="text-muted mx-auto mt-8 max-w-2xl text-lg leading-8">
                         Rewrite emotional, awkward and unprofessional thoughts into
-                        confident communication using Gemini AI.
+                        clear, confident communication with ThoughtFilter-1.0,
+                        powered by a QLoRA fine-tuned Qwen3-4B model.
                     </p>
 
                     <div className="mt-12 flex flex-wrap justify-center gap-5">
@@ -44,7 +45,7 @@ export default function CTA() {
 
                     <div className="text-muted mt-10 flex flex-wrap justify-center gap-8 text-sm">
                         <span>✅ Free Forever MVP</span>
-                        <span>⚡ Powered by Gemini AI</span>
+                        <span>⚡ Powered by ThoughtFilter-1.0</span>
                         <span>🔒 Secure Authentication</span>
                     </div>
                 </div>
